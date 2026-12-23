@@ -26,7 +26,7 @@ name = "anthropic"
 version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "anyio" },
+    { name = "anyio", specifier = "==4.15.1" },
     { name = "docstring-parser" },
     { name = "httpx2" },
     { name = "jiter" },
@@ -115,7 +115,7 @@ version = "1.9.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorama", marker = "sys_platform == 'win32'" },
-    { name = "pyyaml" },
+    { name = "pyyaml", specifier = "==6.0.3" },
     { name = "rich" },
     { name = "stevedore" },
 ]
@@ -768,7 +768,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
-    { name = "pyyaml" },
+    { name = "pyyaml", specifier = "==6.0.3" },
 ]
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d5/a1/5bcd3046e4b46dca14019efbd46850347216a22541c28ffa163640cb3679/ctranslate2-4.8.3-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:6d148423847df057662969866a434d5e1d58294b6cb08c6f9a7ca2613c301220", size = 1285501, upload-time = "2026-10-13T05:57:03.073Z" },
@@ -877,7 +877,7 @@ name = "faster-whisper"
 version = "1.2.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "av" },
+    { name = "av", specifier = "==18.1.0" },
     { name = "ctranslate2" },
     { name = "huggingface-hub" },
     { name = "onnxruntime" },
@@ -1009,329 +1009,329 @@ dependencies = [
     { name = "networkx", version = "3.7", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
-    { name = "pyyaml" },
-    { name = "rapidfuzz" },
-    { name = "tree-sitter" },
-    { name = "tree-sitter-bash" },
-    { name = "tree-sitter-c" },
-    { name = "tree-sitter-c-sharp" },
-    { name = "tree-sitter-cpp" },
-    { name = "tree-sitter-elixir" },
-    { name = "tree-sitter-fortran" },
-    { name = "tree-sitter-go" },
-    { name = "tree-sitter-groovy" },
-    { name = "tree-sitter-java" },
-    { name = "tree-sitter-javascript" },
-    { name = "tree-sitter-json" },
-    { name = "tree-sitter-julia" },
-    { name = "tree-sitter-kotlin" },
-    { name = "tree-sitter-lua" },
-    { name = "tree-sitter-objc" },
-    { name = "tree-sitter-php" },
-    { name = "tree-sitter-powershell" },
-    { name = "tree-sitter-python" },
-    { name = "tree-sitter-ruby" },
-    { name = "tree-sitter-rust" },
-    { name = "tree-sitter-scala" },
-    { name = "tree-sitter-swift" },
-    { name = "tree-sitter-typescript" },
-    { name = "tree-sitter-verilog" },
-    { name = "tree-sitter-zig" },
+    { name = "pyyaml", specifier = "==6.0.3" },
+    { name = "rapidfuzz", specifier = "==3.14.6" },
+    { name = "tree-sitter", specifier = "==0.25.2" },
+    { name = "tree-sitter-bash", specifier = "==0.25.1" },
+    { name = "tree-sitter-c", specifier = "==0.24.2" },
+    { name = "tree-sitter-c-sharp", specifier = "==0.23.5" },
+    { name = "tree-sitter-cpp", specifier = "==0.23.4" },
+    { name = "tree-sitter-elixir", specifier = "==0.3.5" },
+    { name = "tree-sitter-fortran", specifier = "==0.6.0" },
+    { name = "tree-sitter-go", specifier = "==0.25.0" },
+    { name = "tree-sitter-groovy", specifier = "==0.1.2" },
+    { name = "tree-sitter-java", specifier = "==0.23.5" },
+    { name = "tree-sitter-javascript", specifier = "==0.25.0" },
+    { name = "tree-sitter-json", specifier = "==0.24.8" },
+    { name = "tree-sitter-julia", specifier = "==0.23.1" },
+    { name = "tree-sitter-kotlin", specifier = "==1.1.0" },
+    { name = "tree-sitter-lua", specifier = "==0.5.0" },
+    { name = "tree-sitter-objc", specifier = "==3.0.2" },
+    { name = "tree-sitter-php", specifier = "==0.24.1" },
+    { name = "tree-sitter-powershell", specifier = "==0.26.4" },
+    { name = "tree-sitter-python", specifier = "==0.25.0" },
+    { name = "tree-sitter-ruby", specifier = "==0.23.1" },
+    { name = "tree-sitter-rust", specifier = "==0.24.2" },
+    { name = "tree-sitter-scala", specifier = "==0.26.3" },
+    { name = "tree-sitter-swift", specifier = "==0.7.4" },
+    { name = "tree-sitter-typescript", specifier = "==0.23.2" },
+    { name = "tree-sitter-verilog", specifier = "==1.0.3" },
+    { name = "tree-sitter-zig", specifier = "==1.1.2" },
 ]
 
 [package.optional-dependencies]
 all = [
-    { name = "anthropic" },
-    { name = "anyio" },
-    { name = "av" },
-    { name = "boto3" },
-    { name = "falkordb" },
-    { name = "faster-whisper" },
-    { name = "graspologic", marker = "python_full_version < '3.13'" },
-    { name = "graspologic-native", marker = "python_full_version >= '3.13'" },
-    { name = "jieba", marker = "python_full_version < '3.12'" },
-    { name = "jieba-py", marker = "python_full_version >= '3.12'" },
-    { name = "markdownify" },
-    { name = "matplotlib" },
-    { name = "mcp" },
-    { name = "neo4j" },
+    { name = "anthropic", specifier = "==2.2.0" },
+    { name = "anyio", specifier = "==4.15.1" },
+    { name = "av", specifier = "==18.1.0" },
+    { name = "boto3", specifier = "==1.43.118" },
+    { name = "falkordb", specifier = "==1.8.0" },
+    { name = "faster-whisper", specifier = "==1.2.1" },
+    { name = "graspologic", marker = "python_full_version < '3.13'", specifier = "==3.4.4" },
+    { name = "graspologic-native", marker = "python_full_version >= '3.13'", specifier = "==1.3.1" },
+    { name = "jieba", marker = "python_full_version < '3.12'", specifier = "==0.42.1" },
+    { name = "jieba-py", marker = "python_full_version >= '3.12'", specifier = "==0.46.12" },
+    { name = "markdownify", specifier = "==1.2.3" },
+    { name = "matplotlib", specifier = "==3.11.2" },
+    { name = "mcp", specifier = "==2.3.0" },
+    { name = "neo4j", specifier = "==6.4.1" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
-    { name = "openai" },
-    { name = "openpyxl" },
-    { name = "pillow" },
-    { name = "psycopg", extra = ["binary"] },
-    { name = "pypdf" },
-    { name = "python-docx" },
-    { name = "robotframework" },
-    { name = "starlette" },
-    { name = "tiktoken" },
-    { name = "tree-sitter-commonlisp" },
-    { name = "tree-sitter-dm" },
-    { name = "tree-sitter-hcl" },
+    { name = "openai", specifier = "==3.37.0" },
+    { name = "openpyxl", specifier = "==3.1.5" },
+    { name = "pillow", specifier = "==13.0.0" },
+    { name = "psycopg", extra = ["binary"], specifier = "==3.3.6" },
+    { name = "pypdf", specifier = "==6.21.4" },
+    { name = "python-docx", specifier = "==1.2.0" },
+    { name = "robotframework", specifier = "==7.5" },
+    { name = "starlette", specifier = "==1.9.0" },
+    { name = "tiktoken", specifier = "==0.14.0" },
+    { name = "tree-sitter-commonlisp", specifier = "==0.4.1" },
+    { name = "tree-sitter-dm", specifier = "==0.25.4" },
+    { name = "tree-sitter-hcl", specifier = "==1.2.0" },
     { name = "tree-sitter-language-pack" },
-    { name = "tree-sitter-ocaml" },
-    { name = "tree-sitter-pascal" },
+    { name = "tree-sitter-ocaml", specifier = "==0.26.0" },
+    { name = "tree-sitter-pascal", specifier = "==0.11.0" },
     { name = "tree-sitter-solidity" },
-    { name = "tree-sitter-sql" },
+    { name = "tree-sitter-sql", specifier = "==0.3.11" },
     { name = "tree-sitter-vb-dotnet" },
-    { name = "watchdog" },
-    { name = "yt-dlp" },
+    { name = "watchdog", specifier = "==6.0.0" },
+    { name = "yt-dlp", specifier = "==2026.10.21" },
 ]
 anthropic = [
-    { name = "anthropic" },
+    { name = "anthropic", specifier = "==2.2.0" },
 ]
 bedrock = [
-    { name = "boto3" },
+    { name = "boto3", specifier = "==1.43.118" },
 ]
 chinese = [
-    { name = "jieba", marker = "python_full_version < '3.12'" },
-    { name = "jieba-py", marker = "python_full_version >= '3.12'" },
+    { name = "jieba", marker = "python_full_version < '3.12'", specifier = "==0.42.1" },
+    { name = "jieba-py", marker = "python_full_version >= '3.12'", specifier = "==0.46.12" },
 ]
 commonlisp = [
-    { name = "tree-sitter-commonlisp" },
+    { name = "tree-sitter-commonlisp", specifier = "==0.4.1" },
 ]
 dm = [
-    { name = "tree-sitter-dm" },
+    { name = "tree-sitter-dm", specifier = "==0.25.4" },
 ]
 erlang = [
     { name = "tree-sitter-language-pack" },
 ]
 falkordb = [
-    { name = "falkordb" },
+    { name = "falkordb", specifier = "==1.8.0" },
 ]
 gemini = [
-    { name = "openai" },
-    { name = "tiktoken" },
+    { name = "openai", specifier = "==3.37.0" },
+    { name = "tiktoken", specifier = "==0.14.0" },
 ]
 google = [
-    { name = "openpyxl" },
+    { name = "openpyxl", specifier = "==3.1.5" },
 ]
 kimi = [
-    { name = "openai" },
-    { name = "tiktoken" },
+    { name = "openai", specifier = "==3.37.0" },
+    { name = "tiktoken", specifier = "==0.14.0" },
 ]
 leiden = [
-    { name = "graspologic", marker = "python_full_version < '3.13'" },
-    { name = "graspologic-native", marker = "python_full_version >= '3.13'" },
+    { name = "graspologic", marker = "python_full_version < '3.13'", specifier = "==3.4.4" },
+    { name = "graspologic-native", marker = "python_full_version >= '3.13'", specifier = "==1.3.1" },
 ]
 mcp = [
-    { name = "anyio" },
-    { name = "mcp" },
-    { name = "starlette" },
+    { name = "anyio", specifier = "==4.15.1" },
+    { name = "mcp", specifier = "==2.3.0" },
+    { name = "starlette", specifier = "==1.9.0" },
 ]
 neo4j = [
-    { name = "neo4j" },
+    { name = "neo4j", specifier = "==6.4.1" },
 ]
 ocaml = [
-    { name = "tree-sitter-ocaml" },
+    { name = "tree-sitter-ocaml", specifier = "==0.26.0" },
 ]
 office = [
-    { name = "openpyxl" },
-    { name = "python-docx" },
+    { name = "openpyxl", specifier = "==3.1.5" },
+    { name = "python-docx", specifier = "==1.2.0" },
 ]
 ollama = [
-    { name = "openai" },
+    { name = "openai", specifier = "==3.37.0" },
 ]
 openai = [
-    { name = "openai" },
-    { name = "tiktoken" },
+    { name = "openai", specifier = "==3.37.0" },
+    { name = "tiktoken", specifier = "==0.14.0" },
 ]
 pascal = [
-    { name = "tree-sitter-pascal" },
+    { name = "tree-sitter-pascal", specifier = "==0.11.0" },
 ]
 pdf = [
-    { name = "markdownify" },
-    { name = "pypdf" },
+    { name = "markdownify", specifier = "==1.2.3" },
+    { name = "pypdf", specifier = "==6.21.4" },
 ]
 postgres = [
-    { name = "psycopg", extra = ["binary"] },
-    { name = "tree-sitter-sql" },
+    { name = "psycopg", extra = ["binary"], specifier = "==3.3.6" },
+    { name = "tree-sitter-sql", specifier = "==0.3.11" },
 ]
 r = [
     { name = "tree-sitter-language-pack" },
 ]
 robot = [
-    { name = "robotframework" },
+    { name = "robotframework", specifier = "==7.5" },
 ]
 solidity = [
     { name = "tree-sitter-solidity" },
 ]
 sql = [
-    { name = "tree-sitter-sql" },
+    { name = "tree-sitter-sql", specifier = "==0.3.11" },
 ]
 svg = [
-    { name = "matplotlib" },
+    { name = "matplotlib", specifier = "==3.11.2" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
-    { name = "pillow" },
+    { name = "pillow", specifier = "==13.0.0" },
 ]
 terraform = [
-    { name = "tree-sitter-hcl" },
+    { name = "tree-sitter-hcl", specifier = "==1.2.0" },
 ]
 vbnet = [
     { name = "tree-sitter-vb-dotnet" },
 ]
 video = [
-    { name = "av" },
-    { name = "faster-whisper" },
-    { name = "yt-dlp" },
+    { name = "av", specifier = "==18.1.0" },
+    { name = "faster-whisper", specifier = "==1.2.1" },
+    { name = "yt-dlp", specifier = "==2026.10.21" },
 ]
 watch = [
-    { name = "watchdog" },
+    { name = "watchdog", specifier = "==6.0.0" },
 ]
 
 [package.dev-dependencies]
 dev = [
-    { name = "bandit" },
-    { name = "build" },
-    { name = "hypothesis" },
-    { name = "nuitka" },
-    { name = "patchelf", marker = "sys_platform != 'win32'" },
-    { name = "pip-audit" },
-    { name = "pre-commit" },
-    { name = "pyright" },
-    { name = "pytest" },
-    { name = "pytest-cov" },
-    { name = "ruff" },
-    { name = "setuptools" },
-    { name = "tree-sitter-commonlisp" },
-    { name = "tree-sitter-hcl" },
-    { name = "tree-sitter-ocaml" },
-    { name = "wheel" },
+    { name = "bandit", specifier = "==1.9.4" },
+    { name = "build", specifier = "==1.6.1" },
+    { name = "hypothesis", specifier = "==6.170.8" },
+    { name = "nuitka", specifier = "==4.3.1" },
+    { name = "patchelf", marker = "sys_platform != 'win32'", specifier = "==0.19.1.0" },
+    { name = "pip-audit", specifier = "==2.10.1" },
+    { name = "pre-commit", specifier = "==4.7.0" },
+    { name = "pyright", specifier = "==1.1.414" },
+    { name = "pytest", specifier = "==9.1.1" },
+    { name = "pytest-cov", specifier = "==7.1.0" },
+    { name = "ruff", specifier = "==0.17.2" },
+    { name = "setuptools", specifier = "==84.2.1" },
+    { name = "tree-sitter-commonlisp", specifier = "==0.4.1" },
+    { name = "tree-sitter-hcl", specifier = "==1.2.0" },
+    { name = "tree-sitter-ocaml", specifier = "==0.26.0" },
+    { name = "wheel", specifier = "==0.48.0" },
 ]
 
 [package.metadata]
 requires-dist = [
-    { name = "anthropic", marker = "extra == 'all'" },
-    { name = "anthropic", marker = "extra == 'anthropic'" },
-    { name = "anyio", marker = "extra == 'all'", specifier = ">=4.14.2" },
-    { name = "anyio", marker = "extra == 'mcp'", specifier = ">=4.14.2" },
-    { name = "av", marker = "python_full_version >= '3.11' and extra == 'all'", specifier = ">=11,<19" },
-    { name = "av", marker = "python_full_version >= '3.11' and extra == 'video'", specifier = ">=11,<19" },
-    { name = "boto3", marker = "extra == 'all'" },
-    { name = "boto3", marker = "extra == 'bedrock'" },
-    { name = "falkordb", marker = "extra == 'all'" },
-    { name = "falkordb", marker = "extra == 'falkordb'" },
-    { name = "faster-whisper", marker = "python_full_version >= '3.11' and extra == 'all'" },
-    { name = "faster-whisper", marker = "python_full_version >= '3.11' and extra == 'video'" },
-    { name = "graspologic", marker = "python_full_version < '3.13' and extra == 'all'" },
-    { name = "graspologic", marker = "python_full_version < '3.13' and extra == 'leiden'" },
-    { name = "graspologic-native", marker = "python_full_version >= '3.13' and extra == 'all'", specifier = ">=1.3.1,<2" },
-    { name = "graspologic-native", marker = "python_full_version >= '3.13' and extra == 'leiden'", specifier = ">=1.3.1,<2" },
-    { name = "jieba", marker = "python_full_version < '3.12' and extra == 'all'" },
-    { name = "jieba", marker = "python_full_version < '3.12' and extra == 'chinese'" },
-    { name = "jieba-py", marker = "python_full_version >= '3.12' and extra == 'all'", specifier = ">=0.46.12,<1" },
-    { name = "jieba-py", marker = "python_full_version >= '3.12' and extra == 'chinese'", specifier = ">=0.46.12,<1" },
-    { name = "markdownify", marker = "extra == 'all'" },
-    { name = "markdownify", marker = "extra == 'pdf'" },
-    { name = "matplotlib", marker = "extra == 'all'" },
-    { name = "matplotlib", marker = "extra == 'svg'" },
-    { name = "mcp", marker = "extra == 'all'", specifier = ">=1,<3" },
-    { name = "mcp", marker = "extra == 'mcp'", specifier = ">=1,<3" },
-    { name = "neo4j", marker = "extra == 'all'" },
-    { name = "neo4j", marker = "extra == 'neo4j'" },
-    { name = "networkx", specifier = ">=3.4" },
-    { name = "numpy", specifier = ">=1.21" },
-    { name = "numpy", marker = "python_full_version >= '3.13' and extra == 'all'", specifier = ">=2.0" },
-    { name = "numpy", marker = "python_full_version >= '3.13' and extra == 'svg'", specifier = ">=2.0" },
-    { name = "openai", marker = "extra == 'all'" },
-    { name = "openai", marker = "extra == 'gemini'" },
-    { name = "openai", marker = "extra == 'kimi'" },
-    { name = "openai", marker = "extra == 'ollama'" },
-    { name = "openai", marker = "extra == 'openai'" },
-    { name = "openpyxl", marker = "extra == 'all'" },
-    { name = "openpyxl", marker = "extra == 'google'" },
-    { name = "openpyxl", marker = "extra == 'office'" },
-    { name = "pillow", marker = "extra == 'all'", specifier = ">=13.0.0" },
-    { name = "pillow", marker = "extra == 'svg'", specifier = ">=13.0.0" },
-    { name = "psycopg", extras = ["binary"], marker = "extra == 'all'" },
-    { name = "psycopg", extras = ["binary"], marker = "extra == 'postgres'" },
-    { name = "pypdf", marker = "extra == 'all'", specifier = ">=6.21.4" },
-    { name = "pypdf", marker = "extra == 'pdf'", specifier = ">=6.21.4" },
-    { name = "python-docx", marker = "extra == 'all'" },
-    { name = "python-docx", marker = "extra == 'office'" },
-    { name = "pyyaml", specifier = ">=6.0" },
-    { name = "rapidfuzz", specifier = ">=3.0" },
-    { name = "robotframework", marker = "extra == 'all'", specifier = ">=4.0" },
-    { name = "robotframework", marker = "extra == 'robot'", specifier = ">=4.0" },
-    { name = "starlette", marker = "extra == 'all'", specifier = ">=1.3.1,<2" },
-    { name = "starlette", marker = "extra == 'mcp'", specifier = ">=1.3.1,<2" },
-    { name = "tiktoken", marker = "extra == 'all'" },
-    { name = "tiktoken", marker = "extra == 'gemini'" },
-    { name = "tiktoken", marker = "extra == 'kimi'" },
-    { name = "tiktoken", marker = "extra == 'openai'" },
-    { name = "tomli", marker = "python_full_version < '3.11'", specifier = ">=2.0.1" },
-    { name = "tree-sitter", specifier = ">=0.25,<0.26" },
-    { name = "tree-sitter-bash", specifier = ">=0.23,<0.27" },
-    { name = "tree-sitter-c", specifier = ">=0.23,<0.25" },
-    { name = "tree-sitter-c-sharp", specifier = ">=0.23,<0.25" },
-    { name = "tree-sitter-commonlisp", marker = "extra == 'all'" },
-    { name = "tree-sitter-commonlisp", marker = "extra == 'commonlisp'" },
-    { name = "tree-sitter-cpp", specifier = ">=0.23,<0.25" },
-    { name = "tree-sitter-dm", marker = "extra == 'all'", specifier = ">=0.25,<0.26" },
-    { name = "tree-sitter-dm", marker = "extra == 'dm'", specifier = ">=0.25,<0.26" },
-    { name = "tree-sitter-elixir", specifier = ">=0.3,<0.5" },
-    { name = "tree-sitter-fortran", specifier = ">=0.6,<0.8" },
-    { name = "tree-sitter-go", specifier = ">=0.23,<0.26" },
-    { name = "tree-sitter-groovy", specifier = ">=0.1,<0.3" },
-    { name = "tree-sitter-hcl", marker = "extra == 'all'" },
-    { name = "tree-sitter-hcl", marker = "extra == 'terraform'" },
-    { name = "tree-sitter-java", specifier = ">=0.23,<0.25" },
-    { name = "tree-sitter-javascript", specifier = ">=0.23,<0.26" },
-    { name = "tree-sitter-json", specifier = ">=0.23,<0.26" },
-    { name = "tree-sitter-julia", specifier = ">=0.23,<0.25" },
-    { name = "tree-sitter-kotlin", specifier = ">=1.0,<2.0" },
+    { name = "anthropic", marker = "extra == 'all'", specifier = "==2.2.0" },
+    { name = "anthropic", marker = "extra == 'anthropic'", specifier = "==2.2.0" },
+    { name = "anyio", marker = "extra == 'all'", specifier = "==4.15.1" },
+    { name = "anyio", marker = "extra == 'mcp'", specifier = "==4.15.1" },
+    { name = "av", marker = "python_full_version >= '3.11' and extra == 'all'", specifier = "==18.1.0" },
+    { name = "av", marker = "python_full_version >= '3.11' and extra == 'video'", specifier = "==18.1.0" },
+    { name = "boto3", marker = "extra == 'all'", specifier = "==1.43.118" },
+    { name = "boto3", marker = "extra == 'bedrock'", specifier = "==1.43.118" },
+    { name = "falkordb", marker = "extra == 'all'", specifier = "==1.8.0" },
+    { name = "falkordb", marker = "extra == 'falkordb'", specifier = "==1.8.0" },
+    { name = "faster-whisper", marker = "python_full_version >= '3.11' and extra == 'all'", specifier = "==1.2.1" },
+    { name = "faster-whisper", marker = "python_full_version >= '3.11' and extra == 'video'", specifier = "==1.2.1" },
+    { name = "graspologic", marker = "python_full_version < '3.13' and extra == 'all'", specifier = "==3.4.4" },
+    { name = "graspologic", marker = "python_full_version < '3.13' and extra == 'leiden'", specifier = "==3.4.4" },
+    { name = "graspologic-native", marker = "python_full_version >= '3.13' and extra == 'all'", specifier = "==1.3.1" },
+    { name = "graspologic-native", marker = "python_full_version >= '3.13' and extra == 'leiden'", specifier = "==1.3.1" },
+    { name = "jieba", marker = "python_full_version < '3.12' and extra == 'all'", specifier = "==0.42.1" },
+    { name = "jieba", marker = "python_full_version < '3.12' and extra == 'chinese'", specifier = "==0.42.1" },
+    { name = "jieba-py", marker = "python_full_version >= '3.12' and extra == 'all'", specifier = "==0.46.12" },
+    { name = "jieba-py", marker = "python_full_version >= '3.12' and extra == 'chinese'", specifier = "==0.46.12" },
+    { name = "markdownify", marker = "extra == 'all'", specifier = "==1.2.3" },
+    { name = "markdownify", marker = "extra == 'pdf'", specifier = "==1.2.3" },
+    { name = "matplotlib", marker = "extra == 'all'", specifier = "==3.11.2" },
+    { name = "matplotlib", marker = "extra == 'svg'", specifier = "==3.11.2" },
+    { name = "mcp", marker = "extra == 'all'", specifier = "==2.3.0" },
+    { name = "mcp", marker = "extra == 'mcp'", specifier = "==2.3.0" },
+    { name = "neo4j", marker = "extra == 'all'", specifier = "==6.4.1" },
+    { name = "neo4j", marker = "extra == 'neo4j'", specifier = "==6.4.1" },
+    { name = "networkx", specifier = "==3.7" },
+    { name = "numpy", specifier = "==2.5.4" },
+    { name = "numpy", marker = "python_full_version >= '3.13' and extra == 'all'", specifier = "==2.5.4" },
+    { name = "numpy", marker = "python_full_version >= '3.13' and extra == 'svg'", specifier = "==2.5.4" },
+    { name = "openai", marker = "extra == 'all'", specifier = "==3.37.0" },
+    { name = "openai", marker = "extra == 'gemini'", specifier = "==3.37.0" },
+    { name = "openai", marker = "extra == 'kimi'", specifier = "==3.37.0" },
+    { name = "openai", marker = "extra == 'ollama'", specifier = "==3.37.0" },
+    { name = "openai", marker = "extra == 'openai'", specifier = "==3.37.0" },
+    { name = "openpyxl", marker = "extra == 'all'", specifier = "==3.1.5" },
+    { name = "openpyxl", marker = "extra == 'google'", specifier = "==3.1.5" },
+    { name = "openpyxl", marker = "extra == 'office'", specifier = "==3.1.5" },
+    { name = "pillow", marker = "extra == 'all'", specifier = "==13.0.0" },
+    { name = "pillow", marker = "extra == 'svg'", specifier = "==13.0.0" },
+    { name = "psycopg", extras = ["binary"], marker = "extra == 'all'", specifier = "==3.3.6" },
+    { name = "psycopg", extras = ["binary"], marker = "extra == 'postgres'", specifier = "==3.3.6" },
+    { name = "pypdf", marker = "extra == 'all'", specifier = "==6.21.4" },
+    { name = "pypdf", marker = "extra == 'pdf'", specifier = "==6.21.4" },
+    { name = "python-docx", marker = "extra == 'all'", specifier = "==1.2.0" },
+    { name = "python-docx", marker = "extra == 'office'", specifier = "==1.2.0" },
+    { name = "pyyaml", specifier = "==6.0.3" },
+    { name = "rapidfuzz", specifier = "==3.14.6" },
+    { name = "robotframework", marker = "extra == 'all'", specifier = "==7.5" },
+    { name = "robotframework", marker = "extra == 'robot'", specifier = "==7.5" },
+    { name = "starlette", marker = "extra == 'all'", specifier = "==1.9.0" },
+    { name = "starlette", marker = "extra == 'mcp'", specifier = "==1.9.0" },
+    { name = "tiktoken", marker = "extra == 'all'", specifier = "==0.14.0" },
+    { name = "tiktoken", marker = "extra == 'gemini'", specifier = "==0.14.0" },
+    { name = "tiktoken", marker = "extra == 'kimi'", specifier = "==0.14.0" },
+    { name = "tiktoken", marker = "extra == 'openai'", specifier = "==0.14.0" },
+    { name = "tomli", marker = "python_full_version < '3.11'", specifier = "==2.5.0" },
+    { name = "tree-sitter", specifier = "==0.25.2" },
+    { name = "tree-sitter-bash", specifier = "==0.25.1" },
+    { name = "tree-sitter-c", specifier = "==0.24.2" },
+    { name = "tree-sitter-c-sharp", specifier = "==0.23.5" },
+    { name = "tree-sitter-commonlisp", marker = "extra == 'all'", specifier = "==0.4.1" },
+    { name = "tree-sitter-commonlisp", marker = "extra == 'commonlisp'", specifier = "==0.4.1" },
+    { name = "tree-sitter-cpp", specifier = "==0.23.4" },
+    { name = "tree-sitter-dm", marker = "extra == 'all'", specifier = "==0.25.4" },
+    { name = "tree-sitter-dm", marker = "extra == 'dm'", specifier = "==0.25.4" },
+    { name = "tree-sitter-elixir", specifier = "==0.3.5" },
+    { name = "tree-sitter-fortran", specifier = "==0.6.0" },
+    { name = "tree-sitter-go", specifier = "==0.25.0" },
+    { name = "tree-sitter-groovy", specifier = "==0.1.2" },
+    { name = "tree-sitter-hcl", marker = "extra == 'all'", specifier = "==1.2.0" },
+    { name = "tree-sitter-hcl", marker = "extra == 'terraform'", specifier = "==1.2.0" },
+    { name = "tree-sitter-java", specifier = "==0.23.5" },
+    { name = "tree-sitter-javascript", specifier = "==0.25.0" },
+    { name = "tree-sitter-json", specifier = "==0.24.8" },
+    { name = "tree-sitter-julia", specifier = "==0.23.1" },
+    { name = "tree-sitter-kotlin", specifier = "==1.1.0" },
     { name = "tree-sitter-language-pack", marker = "extra == 'all'", specifier = "==0.11.0" },
     { name = "tree-sitter-language-pack", marker = "extra == 'erlang'", specifier = "==0.11.0" },
     { name = "tree-sitter-language-pack", marker = "extra == 'r'", specifier = "==0.11.0" },
-    { name = "tree-sitter-lua", specifier = ">=0.2,<0.6" },
-    { name = "tree-sitter-objc", specifier = ">=3.0,<4.0" },
-    { name = "tree-sitter-ocaml", marker = "extra == 'all'" },
-    { name = "tree-sitter-ocaml", marker = "extra == 'ocaml'" },
-    { name = "tree-sitter-pascal", marker = "extra == 'all'" },
-    { name = "tree-sitter-pascal", marker = "extra == 'pascal'" },
-    { name = "tree-sitter-php", specifier = ">=0.23,<0.25" },
-    { name = "tree-sitter-powershell", specifier = ">=0.26,<0.28" },
-    { name = "tree-sitter-python", specifier = ">=0.23,<0.26" },
-    { name = "tree-sitter-ruby", specifier = ">=0.23,<0.25" },
-    { name = "tree-sitter-rust", specifier = ">=0.23,<0.25" },
-    { name = "tree-sitter-scala", specifier = ">=0.23,<0.27" },
+    { name = "tree-sitter-lua", specifier = "==0.5.0" },
+    { name = "tree-sitter-objc", specifier = "==3.0.2" },
+    { name = "tree-sitter-ocaml", marker = "extra == 'all'", specifier = "==0.26.0" },
+    { name = "tree-sitter-ocaml", marker = "extra == 'ocaml'", specifier = "==0.26.0" },
+    { name = "tree-sitter-pascal", marker = "extra == 'all'", specifier = "==0.11.0" },
+    { name = "tree-sitter-pascal", marker = "extra == 'pascal'", specifier = "==0.11.0" },
+    { name = "tree-sitter-php", specifier = "==0.24.1" },
+    { name = "tree-sitter-powershell", specifier = "==0.26.4" },
+    { name = "tree-sitter-python", specifier = "==0.25.0" },
+    { name = "tree-sitter-ruby", specifier = "==0.23.1" },
+    { name = "tree-sitter-rust", specifier = "==0.24.2" },
+    { name = "tree-sitter-scala", specifier = "==0.26.3" },
     { name = "tree-sitter-solidity", marker = "extra == 'all'", specifier = "==1.2.13" },
     { name = "tree-sitter-solidity", marker = "extra == 'solidity'", specifier = "==1.2.13" },
-    { name = "tree-sitter-sql", marker = "extra == 'all'" },
-    { name = "tree-sitter-sql", marker = "extra == 'postgres'" },
-    { name = "tree-sitter-sql", marker = "extra == 'sql'" },
-    { name = "tree-sitter-swift", specifier = ">=0.7,<0.9" },
-    { name = "tree-sitter-typescript", specifier = ">=0.23,<0.25" },
+    { name = "tree-sitter-sql", marker = "extra == 'all'", specifier = "==0.3.11" },
+    { name = "tree-sitter-sql", marker = "extra == 'postgres'", specifier = "==0.3.11" },
+    { name = "tree-sitter-sql", marker = "extra == 'sql'", specifier = "==0.3.11" },
+    { name = "tree-sitter-swift", specifier = "==0.7.4" },
+    { name = "tree-sitter-typescript", specifier = "==0.23.2" },
     { name = "tree-sitter-vb-dotnet", marker = "extra == 'all'", specifier = "==0.3.0" },
     { name = "tree-sitter-vb-dotnet", marker = "extra == 'vbnet'", specifier = "==0.3.0" },
-    { name = "tree-sitter-verilog", specifier = ">=1.0,<2.0" },
-    { name = "tree-sitter-zig", specifier = ">=1.0,<2.0" },
-    { name = "watchdog", marker = "extra == 'all'" },
-    { name = "watchdog", marker = "extra == 'watch'" },
-    { name = "yt-dlp", marker = "extra == 'all'", specifier = ">=2026.7.4" },
-    { name = "yt-dlp", marker = "extra == 'video'", specifier = ">=2026.7.4" },
+    { name = "tree-sitter-verilog", specifier = "==1.0.3" },
+    { name = "tree-sitter-zig", specifier = "==1.1.2" },
+    { name = "watchdog", marker = "extra == 'all'", specifier = "==6.0.0" },
+    { name = "watchdog", marker = "extra == 'watch'", specifier = "==6.0.0" },
+    { name = "yt-dlp", marker = "extra == 'all'", specifier = "==2026.10.21" },
+    { name = "yt-dlp", marker = "extra == 'video'", specifier = "==2026.10.21" },
 ]
 provides-extras = ["mcp", "neo4j", "falkordb", "pdf", "watch", "svg", "leiden", "office", "google", "postgres", "video", "kimi", "ollama", "bedrock", "anthropic", "gemini", "openai", "chinese", "sql", "pascal", "dm", "terraform", "ocaml", "commonlisp", "robot", "vbnet", "r", "erlang", "solidity", "all"]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "bandit", specifier = ">=1.9.4" },
-    { name = "build", specifier = ">=1.5.0" },
-    { name = "hypothesis", specifier = ">=6.152.7" },
-    { name = "nuitka", specifier = ">=4.1" },
-    { name = "patchelf", marker = "sys_platform != 'win32'", specifier = ">=0.17.2.4" },
-    { name = "pip-audit", specifier = ">=2.10.0" },
-    { name = "pre-commit", specifier = ">=4.6.0" },
-    { name = "pyright", specifier = ">=1.1.409" },
-    { name = "pytest", specifier = ">=9.0.3" },
-    { name = "pytest-cov", specifier = ">=7.1.0" },
-    { name = "ruff", specifier = ">=0.15.13" },
-    { name = "setuptools", specifier = ">=83.0.0" },
-    { name = "tomli", marker = "python_full_version < '3.11'", specifier = ">=2.0" },
-    { name = "tree-sitter-commonlisp", specifier = ">=0.4.1" },
-    { name = "tree-sitter-hcl", specifier = ">=1.2.0" },
-    { name = "tree-sitter-ocaml", specifier = ">=0.25.0" },
-    { name = "wheel", specifier = ">=0.47.0" },
+    { name = "bandit", specifier = "==1.9.4" },
+    { name = "build", specifier = "==1.6.1" },
+    { name = "hypothesis", specifier = "==6.170.8" },
+    { name = "nuitka", specifier = "==4.3.1" },
+    { name = "patchelf", marker = "sys_platform != 'win32'", specifier = "==0.19.1.0" },
+    { name = "pip-audit", specifier = "==2.10.1" },
+    { name = "pre-commit", specifier = "==4.7.0" },
+    { name = "pyright", specifier = "==1.1.414" },
+    { name = "pytest", specifier = "==9.1.1" },
+    { name = "pytest-cov", specifier = "==7.1.0" },
+    { name = "ruff", specifier = "==0.17.2" },
+    { name = "setuptools", specifier = "==84.2.1" },
+    { name = "tomli", marker = "python_full_version < '3.11'", specifier = "==2.5.0" },
+    { name = "tree-sitter-commonlisp", specifier = "==0.4.1" },
+    { name = "tree-sitter-hcl", specifier = "==1.2.0" },
+    { name = "tree-sitter-ocaml", specifier = "==0.26.0" },
+    { name = "wheel", specifier = "==0.48.0" },
 ]
 
 [[package]]
@@ -1343,10 +1343,10 @@ dependencies = [
     { name = "beartype", marker = "python_full_version < '3.13'" },
     { name = "future", marker = "python_full_version < '3.13'" },
     { name = "gensim", marker = "python_full_version < '3.13'" },
-    { name = "graspologic-native", marker = "python_full_version < '3.13'" },
+    { name = "graspologic-native", marker = "python_full_version < '3.13'", specifier = "==1.3.1" },
     { name = "hyppo", marker = "python_full_version < '3.13'" },
     { name = "joblib", marker = "python_full_version < '3.13'" },
-    { name = "matplotlib", marker = "python_full_version < '3.13'" },
+    { name = "matplotlib", marker = "python_full_version < '3.13'", specifier = "==3.11.2" },
     { name = "networkx", version = "3.6.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "networkx", version = "3.7", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version == '3.12.*'" },
     { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
@@ -1435,7 +1435,7 @@ name = "httpx2"
 version = "2.16.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "anyio", marker = "sys_platform != 'emscripten'" },
+    { name = "anyio", marker = "sys_platform != 'emscripten'", specifier = "==4.15.1" },
     { name = "httpcore2", marker = "sys_platform != 'emscripten'" },
     { name = "httpx2-jsfetch", marker = "python_full_version >= '3.12' and sys_platform == 'emscripten'" },
     { name = "idna" },
@@ -1467,7 +1467,7 @@ dependencies = [
     { name = "hf-xet", marker = "platform_machine == 'AMD64' or platform_machine == 'ARM64' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'" },
     { name = "httpx2" },
     { name = "packaging" },
-    { name = "pyyaml" },
+    { name = "pyyaml", specifier = "==6.0.3" },
     { name = "tqdm" },
     { name = "typing-extensions" },
 ]
@@ -2045,7 +2045,7 @@ dependencies = [
     { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
     { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.13'" },
     { name = "packaging" },
-    { name = "pillow" },
+    { name = "pillow", specifier = "==13.0.0" },
     { name = "pyparsing" },
     { name = "python-dateutil" },
 ]
@@ -2096,7 +2096,7 @@ name = "mcp"
 version = "2.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "anyio" },
+    { name = "anyio", specifier = "==4.15.1" },
     { name = "httpx2" },
     { name = "jsonschema" },
     { name = "mcp-types" },
@@ -2106,7 +2106,7 @@ dependencies = [
     { name = "python-multipart" },
     { name = "pywin32", marker = "sys_platform == 'win32'" },
     { name = "sse-starlette" },
-    { name = "starlette" },
+    { name = "starlette", specifier = "==1.9.0" },
     { name = "typing-extensions" },
     { name = "typing-inspection" },
     { name = "uvicorn", marker = "sys_platform != 'emscripten'" },
@@ -2434,7 +2434,7 @@ name = "openai"
 version = "3.37.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "anyio" },
+    { name = "anyio", specifier = "==4.15.1" },
     { name = "httpx2" },
     { name = "jiter" },
     { name = "pydantic" },
@@ -2674,7 +2674,7 @@ dependencies = [
     { name = "platformdirs" },
     { name = "requests" },
     { name = "rich" },
-    { name = "tomli" },
+    { name = "tomli", specifier = "==2.5.0" },
     { name = "tomli-w" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/66/a4/f21d5f0a0edabcbce31560b73c7c5a6f72ae87af4236fd1069c8f59a353d/pip_audit-2.10.1.tar.gz", hash = "sha256:1eb4565d19ebe5d48996f4b770b4d2b32887e12cb12cfa637f1a064011b55ffc", size = 54275, upload-time = "2026-06-10T22:17:01.744Z" }
@@ -2763,7 +2763,7 @@ dependencies = [
     { name = "cfgv" },
     { name = "identify" },
     { name = "nodeenv" },
-    { name = "pyyaml" },
+    { name = "pyyaml", specifier = "==6.0.3" },
     { name = "virtualenv" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/3a/c3/6965c2690ddce885ec75121572d065a5b94c5a5d8d3e657927ecda9fd715/pre_commit-4.7.0.tar.gz", hash = "sha256:1f3deee12b914c8fa184bd2b5953391c2e4f36763e403d4a23dc9983fa7c6e86", size = 198120, upload-time = "2026-10-12T20:45:40.32Z" }
@@ -3096,7 +3096,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "coverage" },
     { name = "pluggy" },
-    { name = "pytest" },
+    { name = "pytest", specifier = "==9.1.1" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/b1/51/a849f96e117386044471c8ec2bd6cfebacda285da9525c9106aeb28da671/pytest_cov-7.1.0.tar.gz", hash = "sha256:30674f2b5f6351aa09702a9c8c364f6a01c27aae0c1366ae8016160d1efc56b2", size = 55592, upload-time = "2026-03-21T20:11:16.284Z" }
 wheels = [
@@ -3795,7 +3795,7 @@ name = "seaborn"
 version = "0.13.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "matplotlib", marker = "python_full_version < '3.13'" },
+    { name = "matplotlib", marker = "python_full_version < '3.13'", specifier = "==3.11.2" },
     { name = "numpy", version = "1.26.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.13'" },
     { name = "pandas", marker = "python_full_version < '3.13'" },
 ]
@@ -3866,8 +3866,8 @@ name = "sse-starlette"
 version = "3.5.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "anyio" },
-    { name = "starlette" },
+    { name = "anyio", specifier = "==4.15.1" },
+    { name = "starlette", specifier = "==1.9.0" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e4/be/0123026f719d1a7936f214a88b553bb5701e04ff2511147c1dab0c5035eb/sse_starlette-3.5.0.tar.gz", hash = "sha256:75de713aa8a9441513cc283220826da079d982770965b951e9437720e8bafdb2", size = 36794, upload-time = "2026-09-28T17:48:14.7Z" }
 wheels = [
@@ -3879,7 +3879,7 @@ name = "starlette"
 version = "1.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "anyio" },
+    { name = "anyio", specifier = "==4.15.1" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/ad/eb/4e197bf26b023abafc5e9043ec8710d7de0fcb032d0969045236d72aa0b1/starlette-1.9.0.tar.gz", hash = "sha256:3d931de246ed870e35ce605974440816ef895e592f255d1396cfdf191d4c4318", size = 2732466, upload-time = "2026-10-18T15:50:33.189Z" }
@@ -4405,8 +4405,8 @@ name = "tree-sitter-language-pack"
 version = "0.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "tree-sitter" },
-    { name = "tree-sitter-c-sharp" },
+    { name = "tree-sitter", specifier = "==0.25.2" },
+    { name = "tree-sitter-c-sharp", specifier = "==0.23.5" },
     { name = "tree-sitter-embedded-template" },
     { name = "tree-sitter-yaml" },
 ]
