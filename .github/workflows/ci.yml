@@ -12,6 +12,15 @@ jobs:
     permissions:
       contents: read
 
+  dependency-scan:
+    needs: secret-scan
+    uses: commerceiq/github-workflows/.github/workflows/dependency-scan.yml@main
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      language: python
+
   test:
     runs-on: ubuntu-latest
     strategy:
